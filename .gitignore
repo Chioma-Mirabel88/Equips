@@ -59,3 +59,6 @@ crash.*.log
 tmp/
 temp/
 
+
+# Additional virtual environment backups
+venv_broken_backup/
